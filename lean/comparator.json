@@ -1,0 +1,27 @@
+{
+  "challenge_module": "BilliardRigidityChallenge",
+  "solution_module": "BilliardRigiditySolution",
+  "definition_names": [],
+  "theorem_names": [
+    "BilliardRigidity.fo_dichotomy_H_not_mem",
+    "BilliardRigidity.fo_dichotomy_zero_not_mem",
+    "BilliardRigidity.fo_dichotomy_zero_mem",
+    "BilliardRigidity.fo_dichotomy_H_mem",
+    "BilliardRigidity.exists_horizontal_basis_of_stable",
+    "BilliardRigidity.trace_descent_of_deriv_mem",
+    "BilliardRigidity.pv_log_deriv_identity",
+    "BilliardRigidity.fv_lem_infdescent_filtered",
+    "BilliardRigidity.fv_lem_compact",
+    "BilliardRigidity.prime_cycle_support_card_le",
+    "BilliardRigidity.nilpotent_of_trivial_adjoint_series",
+    "BilliardRigidity.zeroSum_le_of_shift_invariant_nonconstant",
+    "BilliardRigidity.first_slot_radical_properties",
+    "BilliardRigidity.ao_lem_ratios"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

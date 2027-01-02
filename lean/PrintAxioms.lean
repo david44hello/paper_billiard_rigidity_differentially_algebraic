@@ -1,0 +1,39 @@
+-- Copyright (C) Dave Goel 2026--now. See LICENSE.
+module
+
+public import BilliardRigidity
+
+#check @BilliardRigidity.fo_dichotomy_H_not_mem
+#print axioms BilliardRigidity.fo_dichotomy_H_not_mem
+#check @BilliardRigidity.fo_dichotomy_zero_not_mem
+#print axioms BilliardRigidity.fo_dichotomy_zero_not_mem
+#check @BilliardRigidity.fo_dichotomy_zero_mem
+#print axioms BilliardRigidity.fo_dichotomy_zero_mem
+#check @BilliardRigidity.fo_dichotomy_H_mem
+#print axioms BilliardRigidity.fo_dichotomy_H_mem
+#check @BilliardRigidity.exists_horizontal_basis_of_stable
+#print axioms BilliardRigidity.exists_horizontal_basis_of_stable
+#check @BilliardRigidity.trace_descent_of_deriv_mem
+#print axioms BilliardRigidity.trace_descent_of_deriv_mem
+#check @BilliardRigidity.pv_log_deriv_identity
+#print axioms BilliardRigidity.pv_log_deriv_identity
+#check @BilliardRigidity.fv_lem_infdescent_filtered
+#print axioms BilliardRigidity.fv_lem_infdescent_filtered
+#check @BilliardRigidity.fv_lem_compact
+#print axioms BilliardRigidity.fv_lem_compact
+#check @BilliardRigidity.prime_cycle_support_card_le
+#print axioms BilliardRigidity.prime_cycle_support_card_le
+#check @BilliardRigidity.nilpotent_of_trivial_adjoint_series
+#print axioms BilliardRigidity.nilpotent_of_trivial_adjoint_series
+#check @BilliardRigidity.zeroSum_le_of_shift_invariant_nonconstant
+#print axioms BilliardRigidity.zeroSum_le_of_shift_invariant_nonconstant
+#check @BilliardRigidity.first_slot_radical_properties
+#print axioms BilliardRigidity.first_slot_radical_properties
+#check @BilliardRigidity.ao_lem_ratios
+#print axioms BilliardRigidity.ao_lem_ratios
+#check @BilliardRigidity.witness_fo_dichotomy_triple
+#print axioms BilliardRigidity.witness_fo_dichotomy_triple
+#check @BilliardRigidity.witness_fv_lem_compact
+#print axioms BilliardRigidity.witness_fv_lem_compact
+#check @BilliardRigidity.witness_ao_lem_ratios_dim2
+#print axioms BilliardRigidity.witness_ao_lem_ratios_dim2
